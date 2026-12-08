@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+upstash-redis
+openpyxl
+qrcode
+python-dotenv
